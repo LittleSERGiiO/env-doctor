@@ -1,0 +1,28 @@
+{
+  "name": "env-doctor",
+  "version": "1.0.0",
+  "description": "CLI to diagnose missing or empty environment variables by comparing .env against .env.example",
+  "type": "module",
+  "bin": {
+    "env-doctor": "./src/index.js"
+  },
+  "scripts": {
+    "start": "node src/index.js",
+    "test": "node --test tests/env-doctor.test.js"
+  },
+  "keywords": [
+    "env",
+    "dotenv",
+    "environment",
+    "cli",
+    "devtools",
+    "dx",
+    "validation",
+    "env-check"
+  ],
+  "author": "Sergio Mesa",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
